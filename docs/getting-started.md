@@ -8,7 +8,7 @@ checks its own schedule and writes a report.
 - **JDK 21 or later.** Users run on virtual threads. The build is tested on JDK
   21, 23 and 25.
 - **Kotlin**, for the examples here. The library is compiled with Kotlin
-  2.4.20. Java and Scala 3 have their own entry points:
+  2.5.0. Java and Scala 3 have their own entry points:
   [from-java.md](from-java.md), [from-scala.md](from-scala.md).
 - A target to send load to. The examples use `https://orders.internal`; a JDK
   `HttpServer` in the same test is enough to try it out, as the repository's

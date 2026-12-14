@@ -57,6 +57,12 @@ exceptions:
   SwallowedException:
     excludes: ['**/test/**']
 
+potential-bugs:
+  UnreachableCode:
+    # proofload-record's golden output: a TODO stands where the recording's
+    # credential was dropped, so the draft refuses to run until someone fills it.
+    excludes: ['**/proofload/record/generated/**']
+
 naming:
   MatchingDeclarationName:
     # See .editorconfig: a file named for the idea it holds, rather than for

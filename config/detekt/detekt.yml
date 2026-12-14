@@ -67,6 +67,12 @@ naming:
     excludes: ['**/test/**']
 
 style:
+  # detekt 2.0.0-alpha.7 turned these two on by default. Off, as they were
+  # before it, until turning them on is a change of its own.
+  StringShouldBeRawString:
+    active: false
+  ExplicitCollectionElementAccessMethod:
+    active: false
   AbstractClassCanBeInterface:
     # A published sealed class carrying a default is ABI. Turning it into an
     # interface to save a keyword is a break; that trade should be made
@@ -128,15 +134,7 @@ style:
   VarCouldBeVal:
     active: true
     ignoreLateinitVar: false
-  UnnecessaryLet:
-    active: true
-  UnnecessaryApply:
-    active: true
-  UnnecessaryFilter:
-    active: true
   CollapsibleIfStatements:
-    active: true
-  UseIfEmptyOrIfBlank:
     active: true
   ForbiddenMethodCall:
     # A load generator that parks a thread to wait is measuring its own stalls.
@@ -168,4 +166,16 @@ coroutines:
     # Left on. A load generator's dispatchers are its whole behaviour under
     # load, so where one is chosen it is chosen deliberately and named — which
     # is what this rule asks for.
+    active: true
+
+# detekt 2.0.0-alpha.7 moved these from `style` to `standard-library`; they are
+# the functional rules `style` describes.
+standard-library:
+  UnnecessaryLet:
+    active: true
+  UnnecessaryApply:
+    active: true
+  UnnecessaryFilter:
+    active: true
+  UseIfEmptyOrIfBlank:
     active: true

@@ -357,7 +357,7 @@ subprojects {
         // Assertions only. The tests run on the JUnit platform — kotest is here
         // for its matchers and the failure messages they produce, not as a
         // second test framework.
-        "testImplementation"("io.kotest:kotest-assertions-core:6.2.7")
+        "testImplementation"("io.kotest:kotest-assertions-core:6.3.0")
         "testRuntimeOnly"("org.junit.platform:junit-platform-launcher")
     }
 

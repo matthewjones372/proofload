@@ -14,7 +14,7 @@ dependencies {
     // HdrHistogram sits above as the oracle for the encoding.
     testImplementation("com.networknt:json-schema-validator:3.0.9")
     // The validator brings jackson 3.2.1, which has open advisories.
-    testImplementation(platform("tools.jackson:jackson-bom:3.3.0"))
+    testImplementation(platform("tools.jackson:jackson-bom:3.3.1"))
 }
 
 tasks.test {
